@@ -1,0 +1,99 @@
+{
+    "The Onryō – Sadako": {
+        "name": "The Onryō – Sadako",
+        "power": "Deluge of Fear",
+        "unique_perks": [
+            {
+                "name": "Scourge Hook: Floods of Rage"
+            },
+            {
+                "name": "Call of Brine"
+            },
+            {
+                "name": "Merciless Storm"
+            }
+        ],
+        "addons": [
+            {
+                "name": "Cabin Sign",
+                "rarity": "Common"
+            },
+            {
+                "name": "Mother's Mirror",
+                "rarity": "Common"
+            },
+            {
+                "name": "Old Newspaper",
+                "rarity": "Common"
+            },
+            {
+                "name": "Videotape Copy",
+                "rarity": "Common"
+            },
+            {
+                "name": "Clump of Hair",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Reiko's Watch",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Sea-Soaked Cloth",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Well Stone",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Yoichi's Fishing Net",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Bloody Fingernails",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Mother's Comb",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Rickety Pinwheel",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Ring Drawing",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Well Water",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Distorted Photo",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Tape Editing Deck",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Telephone",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "VCR",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Iridescent Videotape",
+                "rarity": "Ultra Rare"
+            },
+            {
+                "name": "Remote Control",
+                "rarity": "Ultra Rare"
+            }
+        ]
+    }
+}

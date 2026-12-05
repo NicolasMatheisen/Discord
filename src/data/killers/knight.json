@@ -1,0 +1,99 @@
+{
+    "The Knight": {
+        "name": "The Knight",
+        "power": "Guardia Compagnia",
+        "unique_perks": [
+            {
+                "name": "Nowhere To Hide"
+            },
+            {
+                "name": "Hex: Face the Darkness"
+            },
+            {
+                "name": "Hubris"
+            }
+        ],
+        "addons": [
+            {
+                "name": "Gritty Lump",
+                "rarity": "Common"
+            },
+            {
+                "name": "Map of the Realm",
+                "rarity": "Common"
+            },
+            {
+                "name": "Pillaged Mead",
+                "rarity": "Common"
+            },
+            {
+                "name": "Tattered Tabard",
+                "rarity": "Common"
+            },
+            {
+                "name": "Battle Axe Head",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Call to Arms",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Cold Steel Manacles",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Dried Horsemeat",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Treated Blade",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Broken Hilt",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Grim Iron Mask",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Ironworker's Tongs",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Sharpened Mount",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Town Watch's Torch",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Blacksmith's Hammer",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Flint and Steel",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Healing Poultice",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Jailer's Chimes",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Iridescent Company Banner",
+                "rarity": "Ultra Rare"
+            },
+            {
+                "name": "Knight's Contract",
+                "rarity": "Ultra Rare"
+            }
+        ]
+    }
+}

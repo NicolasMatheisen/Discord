@@ -1,0 +1,99 @@
+{
+    "The First": {
+        "name": "The First",
+        "power": "Test Subject #001",
+        "unique_perks": [
+            {
+                "name": "Turn Back The Clock"
+            },
+            {
+                "name": "Secret Project"
+            },
+            {
+                "name": "Hex: Hive Mind"
+            }
+        ],
+        "addons": [
+            {
+                "name": "Bead Maze",
+                "rarity": "Common"
+            },
+            {
+                "name": "Mid-Century Radio",
+                "rarity": "Common"
+            },
+            {
+                "name": "Orderly ID",
+                "rarity": "Common"
+            },
+            {
+                "name": "Stained Glass Mural",
+                "rarity": "Common"
+            },
+            {
+                "name": "Bloody Roller Skate",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Clock Hands",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Gutted Supercom",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Shattered Wrist Rocket",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Smashed Cassette Deck",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Electrode Cap",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Forged Death Certificate",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Neck Tendril",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Pizza Goggles",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Victor's Razor Blade",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Black Widow Spider",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Broken Skateboard",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Electroshock Collar",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Rabbit Remains",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Chess Piece",
+                "rarity": "Ultra Rare"
+            },
+            {
+                "name": "Iridescent Soteria Chip",
+                "rarity": "Ultra Rare"
+            }
+        ]
+    }
+}

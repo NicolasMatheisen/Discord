@@ -1,0 +1,99 @@
+{
+    "The Skull Merchant": {
+        "name": "The Skull Merchant",
+        "power": "Eyes In The Sky",
+        "unique_perks": [
+            {
+                "name": "Game Afoot"
+            },
+            {
+                "name": "THWACK!"
+            },
+            {
+                "name": "Leverage"
+            }
+        ],
+        "addons": [
+            {
+                "name": "Adi Valente Issue 1",
+                "rarity": "Common"
+            },
+            {
+                "name": "High-Current Upgrade",
+                "rarity": "Common"
+            },
+            {
+                "name": "High-Power Floodlight",
+                "rarity": "Common"
+            },
+            {
+                "name": "Ultrasonic Speaker",
+                "rarity": "Common"
+            },
+            {
+                "name": "Adaptive Lighting",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Low-Power Mode",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Shotgun Speakers",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Stereo Remote Mic",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Supercharge",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Brown Noise Generator",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Infrared Upgrade",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Loose Screw",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Powdered Glass",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Vital Targeting Processor",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Advanced Movement Prediction",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Geographical Readout",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Prototype Rotor",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Randomised Strobes",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Expired Batteries",
+                "rarity": "Ultra Rare"
+            },
+            {
+                "name": "Iridescent Unpublished Manuscript",
+                "rarity": "Ultra Rare"
+            }
+        ]
+    }
+}

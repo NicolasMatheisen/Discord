@@ -1,0 +1,99 @@
+{
+    "The Judgment": {
+        "name": "The Judgment",
+        "power": "Divine Light",
+        "unique_perks": [
+            {
+                "name": "Celestial Witness"
+            },
+            {
+                "name": "Hex: Under your Thumb"
+            },
+            {
+                "name": "Lay Waste"
+            }
+        ],
+        "addons": [
+            {
+                "name": "Heretic's Mark",
+                "rarity": "Common"
+            },
+            {
+                "name": "Koenrad's Gauntlet",
+                "rarity": "Common"
+            },
+            {
+                "name": "Prayer Kneeler",
+                "rarity": "Common"
+            },
+            {
+                "name": "Searcher's Skull",
+                "rarity": "Common"
+            },
+            {
+                "name": "Aurora's Telereceptor",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Confessor's War Horn",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Magnetised Manacles",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Mark of the Adherent",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Undying Flame",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Blindfold of the Devoted",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Electric Torch",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Holy Winged Icon",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Order of Inquisition",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Superheated Glass",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Chains of the Heretic",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Crown of the Destroyer",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Eyes of Gerhardt",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Improvised Detonators",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Mirror of the Creators",
+                "rarity": "Ultra Rare"
+            },
+            {
+                "name": "Obsidian Feather",
+                "rarity": "Ultra Rare"
+            }
+        ]
+    }
+}

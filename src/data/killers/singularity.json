@@ -1,0 +1,99 @@
+{
+    "The Singularity": {
+        "name": "The Singularity",
+        "power": "Quantum Instantiation",
+        "unique_perks": [
+            {
+                "name": "Genetic Limits"
+            },
+            {
+                "name": "Forced Hesitation"
+            },
+            {
+                "name": "Machine Learning"
+            }
+        ],
+        "addons": [
+            {
+                "name": "Broken Security Key",
+                "rarity": "Common"
+            },
+            {
+                "name": "Diagnostic Tool (Repair)",
+                "rarity": "Common"
+            },
+            {
+                "name": "Heavy Water",
+                "rarity": "Common"
+            },
+            {
+                "name": "Nutritional Slurry",
+                "rarity": "Common"
+            },
+            {
+                "name": "Android Arm",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Cremated Remains",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Cryo Gel",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Kid's Ball Glove",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Ultrasonic Sensor",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Hologram Generator",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Hyperawareness Spray",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Live Wires",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Nanomachine Gel",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Spent Oxygen Tank",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Crew Manifest",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Diagnostic Tool (Construction)",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Foreign Plant Fibres",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Soma Family Photo",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Denied Requisition Form",
+                "rarity": "Ultra Rare"
+            },
+            {
+                "name": "Iridescent Crystal Shard",
+                "rarity": "Ultra Rare"
+            }
+        ]
+    }
+}

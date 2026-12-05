@@ -1,0 +1,99 @@
+{
+    "The Dredge": {
+        "name": "The Dredge",
+        "power": "Reign of Darkness",
+        "unique_perks": [
+            {
+                "name": "Darkness Revealed"
+            },
+            {
+                "name": "Dissolution"
+            },
+            {
+                "name": "Septic Touch"
+            }
+        ],
+        "addons": [
+            {
+                "name": "Caffeine Tablets",
+                "rarity": "Common"
+            },
+            {
+                "name": "Follower's Cowl",
+                "rarity": "Common"
+            },
+            {
+                "name": "Mortar and Pestle",
+                "rarity": "Common"
+            },
+            {
+                "name": "Wooden Plank",
+                "rarity": "Common"
+            },
+            {
+                "name": "Air Freshener",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Burnt Letters",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Fallen Shingle",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Haddie's Calendar",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Malthinker's Skull",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Broken Doll",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Destroyed Pillow",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Ottomarian Writing",
+                "rarity": "Rare"
+            },
+            {
+                "name": "War Helmet",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Worry Stone",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Boat Key",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Field Recorder",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Lavalier Microphone",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Tilling Blade",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Iridescent Wooden Plank",
+                "rarity": "Ultra Rare"
+            },
+            {
+                "name": "Sacrificial Knife",
+                "rarity": "Ultra Rare"
+            }
+        ]
+    }
+}

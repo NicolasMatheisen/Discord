@@ -1,0 +1,99 @@
+{
+    "The Slasher": {
+        "name": "The Slasher",
+        "power": "Omnipresent Evil",
+        "unique_perks": [
+            {
+                "name": "Hex: Scared To Death"
+            },
+            {
+                "name": "Silent Shadow"
+            },
+            {
+                "name": "Rampage"
+            }
+        ],
+        "addons": [
+            {
+                "name": "Bent Wheel",
+                "rarity": "Common"
+            },
+            {
+                "name": "Garden Claw",
+                "rarity": "Common"
+            },
+            {
+                "name": "Knitting Needle",
+                "rarity": "Common"
+            },
+            {
+                "name": "Orderly's Shoe",
+                "rarity": "Common"
+            },
+            {
+                "name": "Bloody Smile",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Coroner's Coffee",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Party Noisemaker",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Sleeping Bag",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Toxic Waste",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Eye Goop",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Imprinted Aluminum",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Mirror Shards",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Sauna Rock",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Two Nails",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Bloody Magazine",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Burnt Fuse",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Deputy's Badge",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Missing Corkscrew",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Dirty Money",
+                "rarity": "Ultra Rare"
+            },
+            {
+                "name": "Iridescent Boat Motor",
+                "rarity": "Ultra Rare"
+            }
+        ]
+    }
+}

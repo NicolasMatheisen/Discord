@@ -1,0 +1,99 @@
+{
+    "The Houndmaster": {
+        "name": "The Houndmaster",
+        "power": "Scent of Blood",
+        "unique_perks": [
+            {
+                "name": "All-Shaking Thunder"
+            },
+            {
+                "name": "Scourge Hook: Jagged Compass"
+            },
+            {
+                "name": "No Quarter"
+            }
+        ],
+        "addons": [
+            {
+                "name": "Creature's Bone",
+                "rarity": "Common"
+            },
+            {
+                "name": "Sticky Pitch",
+                "rarity": "Common"
+            },
+            {
+                "name": "Trainer's Book",
+                "rarity": "Common"
+            },
+            {
+                "name": "Young Coconut",
+                "rarity": "Common"
+            },
+            {
+                "name": "Barley Meal",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Belaying Pins",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Knotted Rope",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Smoked Snapper",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Spyglass",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Fatty Meat",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Spiked Collar",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Training Bell",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Unfinished Map",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Waterskin",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Gunpowder Tin",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Leather Harness",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Marlinspike",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Ship Figurehead",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Iridescent Wheel Handle",
+                "rarity": "Ultra Rare"
+            },
+            {
+                "name": "Torn Novel",
+                "rarity": "Ultra Rare"
+            }
+        ]
+    }
+}

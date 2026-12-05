@@ -1,0 +1,99 @@
+{
+    "The Mastermind": {
+        "name": "The Mastermind",
+        "power": "Virulent Bound",
+        "unique_perks": [
+            {
+                "name": "Superior Anatomy"
+            },
+            {
+                "name": "Awakened Awareness"
+            },
+            {
+                "name": "Terminus"
+            }
+        ],
+        "addons": [
+            {
+                "name": "Jewel Beetle",
+                "rarity": "Common"
+            },
+            {
+                "name": "R.P.D. Shoulder Walkie",
+                "rarity": "Common"
+            },
+            {
+                "name": "Unicorn Medallion",
+                "rarity": "Common"
+            },
+            {
+                "name": "Uroboros Tendril",
+                "rarity": "Common"
+            },
+            {
+                "name": "Bullhorn",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Chalice (Gold)",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Leather Gloves",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Lion Medallion",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Loose Crank",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Egg (Gold)",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Maiden Medallion",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Portable Safe",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Red Herb",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Video Conference Device",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Dark Sunglasses",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Green Herb",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Helicopter Stick",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Uroboros Virus",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Iridescent Uroboros Vial",
+                "rarity": "Ultra Rare"
+            },
+            {
+                "name": "Lab Photo",
+                "rarity": "Ultra Rare"
+            }
+        ]
+    }
+}

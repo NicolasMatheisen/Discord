@@ -1,0 +1,99 @@
+{
+    "The Unknown": {
+        "name": "The Unknown",
+        "power": "UVX (Unknown Venom X)",
+        "unique_perks": [
+            {
+                "name": "Unbound"
+            },
+            {
+                "name": "Unforeseen"
+            },
+            {
+                "name": "Undone"
+            }
+        ],
+        "addons": [
+            {
+                "name": "Blurry Photo",
+                "rarity": "Common"
+            },
+            {
+                "name": "Punctured Eyeball",
+                "rarity": "Common"
+            },
+            {
+                "name": "Rabbit's Foot",
+                "rarity": "Common"
+            },
+            {
+                "name": "Sketch Attempt",
+                "rarity": "Common"
+            },
+            {
+                "name": "Device of Undisclosed Origin",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Last Known Recording",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Notebook of Theories",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Slashed Backpack",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Victim's Map",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "B-Movie Poster",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Footprint Cast",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Front-Page Article",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Hypnotist's Watch",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Vanishing Box",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Discarded Milk Carton",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Homemade Mask",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Obscure Game Cartridge",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Serum Vial",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Captured by the Dark",
+                "rarity": "Ultra Rare"
+            },
+            {
+                "name": "Iridescent OSS Report",
+                "rarity": "Ultra Rare"
+            }
+        ]
+    }
+}

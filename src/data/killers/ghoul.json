@@ -1,0 +1,99 @@
+{
+    "The Ghoul": {
+        "name": "The Ghoul",
+        "power": "One-Eyed Terror",
+        "unique_perks": [
+            {
+                "name": "Hex: Nothing But Misery"
+            },
+            {
+                "name": "Forever Entwined"
+            },
+            {
+                "name": "None Are Free"
+            }
+        ],
+        "addons": [
+            {
+                "name": "Anteiku Apron",
+                "rarity": "Common"
+            },
+            {
+                "name": "Kaneki's Wallet",
+                "rarity": "Common"
+            },
+            {
+                "name": "Taiyaki",
+                "rarity": "Common"
+            },
+            {
+                "name": "The Black Goat's Egg",
+                "rarity": "Common"
+            },
+            {
+                "name": "Blood-Stained Handkerchief",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Broken Chain",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Hide's Headphones",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Hinami's Umbrella",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Kaneki's Satchel",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Amon's Necktie",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Aogiri Tree Robe",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Mado's Glove",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Red Spider Lily",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Rize's Glasses",
+                "rarity": "Rare"
+            },
+            {
+                "name": "CCG ID Card",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Fresh Coffee",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Red-Headed Centipede",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Torture Apparatus",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Iridescent Eye Patch",
+                "rarity": "Ultra Rare"
+            },
+            {
+                "name": "Yamori's Mask",
+                "rarity": "Ultra Rare"
+            }
+        ]
+    }
+}

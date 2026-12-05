@@ -1,0 +1,99 @@
+{
+    "The Huntress": {
+        "name": "The Huntress",
+        "power": "Hunting Hatchets",
+        "unique_perks": [
+            {
+                "name": "Beast of Prey"
+            },
+            {
+                "name": "Territorial Imperative"
+            },
+            {
+                "name": "Hex: Huntress Lullaby"
+            }
+        ],
+        "addons": [
+            {
+                "name": "Amanita Toxin",
+                "rarity": "Common"
+            },
+            {
+                "name": "Bandaged Haft",
+                "rarity": "Common"
+            },
+            {
+                "name": "Coarse Stone",
+                "rarity": "Common"
+            },
+            {
+                "name": "Yellowed Cloth",
+                "rarity": "Common"
+            },
+            {
+                "name": "Leather Loop",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Manna Grass Braid",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Oak Haft",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Shiny Pin",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Weighted Head",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Deerskin Gloves",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Flower Babushka",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Rose Root",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Rusty Head",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Venomous Concoction",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Begrimed Head",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Glowing Concoction",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Infantry Belt",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Wooden Fox",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Iridescent Head",
+                "rarity": "Ultra Rare"
+            },
+            {
+                "name": "Soldier's Puttee",
+                "rarity": "Ultra Rare"
+            }
+        ]
+    }
+}

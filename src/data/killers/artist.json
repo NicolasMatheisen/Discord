@@ -1,0 +1,99 @@
+{
+    "The Artist": {
+        "name": "The Artist",
+        "power": "Birds of Torment",
+        "unique_perks": [
+            {
+                "name": "Grim Embrace"
+            },
+            {
+                "name": "Scourge Hook: Pain Resonance"
+            },
+            {
+                "name": "Hex: Pentimento"
+            }
+        ],
+        "addons": [
+            {
+                "name": "Choclo Corn",
+                "rarity": "Common"
+            },
+            {
+                "name": "Oil Paints",
+                "rarity": "Common"
+            },
+            {
+                "name": "Thick Tar",
+                "rarity": "Common"
+            },
+            {
+                "name": "Vibrant Obituary",
+                "rarity": "Common"
+            },
+            {
+                "name": "Automatic Drawing",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Festering Carrion",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Still Life Crow",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Untitled Agony",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Velvet Fabric",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Charcoal Stick",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Darkest Ink",
+                "rarity": "Rare"
+            },
+            {
+                "name": "O Grief, O Lover",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Silver Bell",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Thorny Nest",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Ink Egg",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Matias' Baby Shoes",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Severed Hands",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Severed Tongue",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Garden of Rot",
+                "rarity": "Ultra Rare"
+            },
+            {
+                "name": "Iridescent Feather",
+                "rarity": "Ultra Rare"
+            }
+        ]
+    }
+}

@@ -1,0 +1,99 @@
+{
+    "The Hillbilly": {
+        "name": "The Hillbilly",
+        "power": "The Chainsaw",
+        "unique_perks": [
+            {
+                "name": "Enduring"
+            },
+            {
+                "name": "Lightborn"
+            },
+            {
+                "name": "Tinkerer"
+            }
+        ],
+        "addons": [
+            {
+                "name": "Counterweight",
+                "rarity": "Common"
+            },
+            {
+                "name": "Cracked Primer Bulb",
+                "rarity": "Common"
+            },
+            {
+                "name": "Discarded Air Filter",
+                "rarity": "Common"
+            },
+            {
+                "name": "Steel Toe Boots",
+                "rarity": "Common"
+            },
+            {
+                "name": "Clogged Intake",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Greased Throttle",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "High-Speed Idler Screw",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Off-Brand Motor Oil",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Thermal Casing",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Begrimed Chains",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Dad's Boots",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Low Kickback Chains",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Ragged Engine",
+                "rarity": "Rare"
+            },
+            {
+                "name": "The Thompsons' Mix",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Apex Muffler",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Filthy Slippers",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "LoPro Chains",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Spiked Boots",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Iridescent Engravings",
+                "rarity": "Ultra Rare"
+            },
+            {
+                "name": "Tuned Carburettor",
+                "rarity": "Ultra Rare"
+            }
+        ]
+    }
+}

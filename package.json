@@ -1,0 +1,31 @@
+{
+  "name": "discord",
+  "version": "1.0.0",
+  "license": "ISC",
+  "author": "Nicolas Matheisen",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon ."
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.14.0",
+    "nodemon": "^3.1.14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NicolasMatheisen/Discord.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/NicolasMatheisen/Discord/issues"
+  },
+  "homepage": "https://github.com/NicolasMatheisen/Discord#readme",
+  "description": ""
+}

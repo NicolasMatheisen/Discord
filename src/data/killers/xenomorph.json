@@ -1,0 +1,99 @@
+{
+    "The Xenomorph": {
+        "name": "The Xenomorph",
+        "power": "Hidden Pursuit",
+        "unique_perks": [
+            {
+                "name": "Ultimate Weapon"
+            },
+            {
+                "name": "Rapid Brutality"
+            },
+            {
+                "name": "Alien Instinct"
+            }
+        ],
+        "addons": [
+            {
+                "name": "Cereal Rations",
+                "rarity": "Common"
+            },
+            {
+                "name": "Drinking Bird",
+                "rarity": "Common"
+            },
+            {
+                "name": "Ovomorph",
+                "rarity": "Common"
+            },
+            {
+                "name": "Ripley's Watch",
+                "rarity": "Common"
+            },
+            {
+                "name": "Ash's Innards",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Brett's Cap",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Crew Headset",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Lambert's Star Map",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Light Wand",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Emergency Helmet",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Kane's Helmet",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Moulted Skin",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Multipurpose Hatchet",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Parker's Headband",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Cat Carrier",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Harpoon Gun",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Self-Destruct Bolt",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Semiotic Keyboard",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Acidic Blood",
+                "rarity": "Ultra Rare"
+            },
+            {
+                "name": "Improvised Cattle Prod",
+                "rarity": "Ultra Rare"
+            }
+        ]
+    }
+}

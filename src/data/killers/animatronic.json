@@ -1,0 +1,99 @@
+{
+    "The Animatronic": {
+        "name": "The Animatronic",
+        "power": "Fazbear's Fright",
+        "unique_perks": [
+            {
+                "name": "Help Wanted"
+            },
+            {
+                "name": "Phantom Fear"
+            },
+            {
+                "name": "Haywire"
+            }
+        ],
+        "addons": [
+            {
+                "name": "Greasy Paper Plate",
+                "rarity": "Common"
+            },
+            {
+                "name": "Help Wanted Ad",
+                "rarity": "Common"
+            },
+            {
+                "name": "Restaurant Menu",
+                "rarity": "Common"
+            },
+            {
+                "name": "Rotten Pizza",
+                "rarity": "Common"
+            },
+            {
+                "name": "Office Phone",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Party Hat",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Ripped Curtain",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Security Guard's Badge",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Streamers",
+                "rarity": "Uncommon"
+            },
+            {
+                "name": "Bonnie's Guitar Strings",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Chica's Bib",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Foxy's Hook",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Freddy's Hat",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Purple Guy Drawing",
+                "rarity": "Rare"
+            },
+            {
+                "name": "Access Panel",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Celebrate! Poster",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Endo CPU",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Loot Bag",
+                "rarity": "Very Rare"
+            },
+            {
+                "name": "Faz-Coin",
+                "rarity": "Ultra Rare"
+            },
+            {
+                "name": "Iridescent Remnant",
+                "rarity": "Ultra Rare"
+            }
+        ]
+    }
+}
