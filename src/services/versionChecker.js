@@ -6,7 +6,7 @@ import 'dotenv/config';
 
 const versionFile = path.join(process.cwd(), 'src', 'data', 'version.json');
 const WEBHOOK_URL = process.env.WEBHOOK_URL;
-
+const DISCORD_USER_ID = process.env.DISCORD_USER_ID;
 
 
 async function sendWebhookNotification(oldVersion, newVersion) {
@@ -17,6 +17,7 @@ async function sendWebhookNotification(oldVersion, newVersion) {
 
 	const payload = {
 		username: 'DBD Version Tracker',
+		content: DISCORD_USER_ID ? `<@${DISCORD_USER_ID}>` : '',
 		embeds: [
 			{
 				title: '🚨 Neues Dead by Daylight Update!',
