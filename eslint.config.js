@@ -1,10 +1,26 @@
 import js from '@eslint/js';
+import globals from 'globals';
+import boundaries from 'eslint-plugin-boundaries';
 
 export default [
 	js.configs.recommended,
 	{
 		languageOptions: {
 			ecmaVersion: 'latest',
+			globals: {
+				...globals.node,
+			},
+		},
+		plugins: {
+			boundaries,
+		},
+		settings: {
+			'boundaries/elements': [
+				{ type: 'commands', pattern: 'src/commands/' },
+				{ type: 'services', pattern: 'src/services/' },
+				{ type: 'data', pattern: 'src/data/' },
+				{ type: 'utils', pattern: 'src/utils/' },
+			],
 		},
 		rules: {
 			'arrow-spacing': ['warn', { before: true, after: true }],
@@ -48,6 +64,23 @@ export default [
 			'space-unary-ops': 'error',
 			'spaced-comment': 'error',
 			yoda: 'error',
+
+			'boundaries/element-types': [
+				'error',
+				{
+					default: 'disallow', // Erstmal ist alles verboten!
+					rules: [
+						// Commands dürfen Services und Utils nutzen
+						{ from: 'commands', allow: ['services', 'utils'] },
+						// Services dürfen nur auf Data und Utils zugreifen (nicht auf Commands!)
+						{ from: 'services', allow: ['data', 'utils'] },
+						// Data darf nur Utils nutzen
+						{ from: 'data', allow: ['utils'] },
+						// Utils sind komplett unabhängig
+						{ from: 'utils', allow: [] },
+					],
+				},
+			],
 		},
 	},
 ];
