@@ -13,7 +13,8 @@ export async function execute(interaction) {
 	try {
 		const version = await getCurrentDBDVersion();
 		await interaction.editReply(`Current Dead by Daylight Version: **${version}**`);
-	} catch (error) {
+	}
+	catch (error) {
 		console.error(error);
 		await interaction.editReply('Error occurred while fetching the Dead by Daylight version.');
 	}

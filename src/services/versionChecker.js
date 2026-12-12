@@ -21,7 +21,7 @@ async function sendWebhookNotification(oldVersion, newVersion) {
 		embeds: [
 			{
 				title: '🚨 Neues Dead by Daylight Update!',
-				description: `Eine neue Version von DBD wurde veröffentlicht.`,
+				description: 'Eine neue Version von DBD wurde veröffentlicht.',
 				color: 0x8b0000,
 				fields: [
 					{
@@ -50,7 +50,8 @@ async function sendWebhookNotification(oldVersion, newVersion) {
 		if (!response.ok) {
 			console.error(`[WEBHOOK ERROR] HTTP Status ${response.status}`);
 		}
-	} catch (error) {
+	}
+	catch (error) {
 		console.error('[WEBHOOK ERROR] Fehler beim Senden des Webhooks:', error);
 	}
 }
@@ -68,11 +69,10 @@ async function checkForNewVersion() {
 
 			fileData.currentVersion = latestVersion;
 			await writeFile(versionFile, JSON.stringify(fileData, null, 2), 'utf8');
-
-			// Benachrichtigung über Webhook senden
 			await sendWebhookNotification(oldVersion, latestVersion);
 		}
-	} catch (error) {
+	}
+	catch (error) {
 		console.error('[ERROR] Konnte version.json nicht verarbeiten:', error);
 	}
 }

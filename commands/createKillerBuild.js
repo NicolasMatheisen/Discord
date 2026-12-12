@@ -339,8 +339,7 @@ export async function execute(interaction) {
 	const warningText = warnings
 		.map(({ groups, message }) => {
 			const groupBlocks = groups.map(({ tag, perks }) => {
-				const header = `**\`{tag}\`**`.replace('{tag}', tag);
-				
+				const header = '**`' + tag + '`**';
 				if (perks.length === 0) {
 					return `${header}\n> \`kein ausgewählter Perk\``;
 				}

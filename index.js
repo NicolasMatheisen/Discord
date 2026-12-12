@@ -16,18 +16,19 @@ const foldersPath = path.join(__dirname, 'commands');
 const commandItems = fs.readdirSync(foldersPath, { withFileTypes: true });
 
 for (const item of commandItems) {
-    if (!item.isFile()) continue;
+	if (!item.isFile()) continue;
 
-    if (!item.name.endsWith('.js')) continue;
+	if (!item.name.endsWith('.js')) continue;
 
-    const filePath = path.join(foldersPath, item.name);
-    const command = await import(filePath);
+	const filePath = path.join(foldersPath, item.name);
+	const command = await import(filePath);
 
-    if ('data' in command && 'execute' in command) {
-        client.commands.set(command.data.name, command);
-    } else {
-        console.log(`[WARNING] The command at ${filePath} is missing a required "data" or "execute" property.`);
-    }
+	if ('data' in command && 'execute' in command) {
+		client.commands.set(command.data.name, command);
+	}
+	else {
+		console.log(`[WARNING] The command at ${filePath} is missing a required "data" or "execute" property.`);
+	}
 }
 
 const eventsPath = path.join(__dirname, 'events');

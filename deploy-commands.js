@@ -23,7 +23,8 @@ for (const item of commandItems) {
 
 	if ('data' in command && 'execute' in command) {
 		commands.push(command.data);
-	} else {
+	}
+	else {
 		console.log(`[WARNING] The command at ${filePath} is missing a required "data" or "execute" property.`);
 	}
 }
