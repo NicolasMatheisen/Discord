@@ -1,5 +1,5 @@
 import { Events } from 'discord.js';
-import { startVersionChecker } from '../src/services/versionChecker.js';
+import { startVersionChecker } from '../services/versionChecker.js';
 
 const readyEvent = {
 	name: Events.ClientReady,
