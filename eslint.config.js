@@ -17,6 +17,7 @@ export default [
 		settings: {
 			'boundaries/elements': [
 				{ type: 'commands', pattern: 'src/commands/' },
+				{ type: 'events', pattern: 'src/events/' },
 				{ type: 'services', pattern: 'src/services/' },
 				{ type: 'data', pattern: 'src/data/' },
 				{ type: 'utils', pattern: 'src/utils/' },
@@ -68,11 +69,14 @@ export default [
 			'boundaries/element-types': [
 				'error',
 				{
-					default: 'disallow', // Erstmal ist alles verboten!
+					default: 'disallow',
+					// Erstmal ist alles verboten!
 					rules: [
 						// Commands dürfen Services und Utils nutzen
 						{ from: 'commands', allow: ['services', 'utils'] },
-						// Services dürfen nur auf Data und Utils zugreifen (nicht auf Commands!)
+						// Events dürfen Services und Utils nutzen
+						{ from: 'events', allow: ['services', 'utils'] },
+						// Services dürfen nur auf Data und Utils zugreifen (nicht auf Commands oder Events!)
 						{ from: 'services', allow: ['data', 'utils'] },
 						// Data darf nur Utils nutzen
 						{ from: 'data', allow: ['utils'] },

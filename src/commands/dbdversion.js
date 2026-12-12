@@ -1,5 +1,5 @@
 import { SlashCommandBuilder } from 'discord.js';
-import { getCurrentDBDVersion } from './utility/getCurrentDBDVersion.js';
+import { getCurrentDBDVersion } from '../utils/getCurrentDBDVersion.js';
 
 export const data = new SlashCommandBuilder()
 	.setName('dbdversion')
