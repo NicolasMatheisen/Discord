@@ -1,6 +1,6 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { getCurrentDBDVersion } from '../../commands/utility/getCurrentDBDVersion.js';
+import { getCurrentDBDVersion } from '../utils/getCurrentDBDVersion.js';
 import 'dotenv/config';
 
 
