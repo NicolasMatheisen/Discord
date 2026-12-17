@@ -1,8 +1,10 @@
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const warningsFile = path.join(process.cwd(), 'src', 'data', 'warnings.json');
-const killersDir = path.join(process.cwd(), 'src', 'data', 'killers');
+const dataDir = fileURLToPath(new URL('../../data', import.meta.url));
+const warningsFile = path.join(dataDir, 'warnings.json');
+const killersDir = path.join(dataDir, 'killers');
 const offeringsFile = path.join(killersDir, 'killerOfferings.json');
 
 export async function loadKillers() {
