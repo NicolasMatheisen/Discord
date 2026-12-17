@@ -6,7 +6,6 @@ import 'dotenv/config';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-
 const versionFile = path.resolve(__dirname, '..', 'data', 'version.json');
 const WEBHOOK_URL = process.env.WEBHOOK_URL;
 const DISCORD_USER_ID = process.env.DISCORD_USER_ID;
@@ -15,7 +14,7 @@ const DISCORD_USER_ID = process.env.DISCORD_USER_ID;
 async function sendWebhookNotification(oldVersion, newVersion) {
 	if (!WEBHOOK_URL || WEBHOOK_URL.includes('HIER_EINFÜGEN')) {
 		console.warn('[WEBHOOK] Keine gültige Webhook-URL konfiguriert.');
-		return;
+		return true;
 	}
 
 	const payload = {
@@ -52,10 +51,14 @@ async function sendWebhookNotification(oldVersion, newVersion) {
 
 		if (!response.ok) {
 			console.error(`[WEBHOOK ERROR] HTTP Status ${response.status}`);
+			return false;
 		}
+
+		return true;
 	}
 	catch (error) {
 		console.error('[WEBHOOK ERROR] Fehler beim Senden des Webhooks:', error);
+		return false;
 	}
 }
 
@@ -70,9 +73,11 @@ async function checkForNewVersion() {
 			const oldVersion = fileData.currentVersion;
 			console.log(`[UPDATE] Neue DBD Version entdeckt: ${latestVersion} (Alt: ${oldVersion})`);
 
-			fileData.currentVersion = latestVersion;
-			await writeFile(versionFile, JSON.stringify(fileData, null, 2), 'utf8');
-			await sendWebhookNotification(oldVersion, latestVersion);
+			const notificationSent = await sendWebhookNotification(oldVersion, latestVersion);
+			if (notificationSent) {
+				fileData.currentVersion = latestVersion;
+				await writeFile(versionFile, JSON.stringify(fileData, null, 2), 'utf8');
+			}
 		}
 	}
 	catch (error) {
