@@ -13,7 +13,7 @@ export async function execute(interaction) {
 	try {
 		const version = await getCurrentDBDVersion();
 		if (!version) {
-			await interaction.editReply('Die aktuelle Dead by Daylight-Version konnte nicht abgerufen werden.');
+			await interaction.editReply('The current Dead by Daylight version could not be fetched.');
 			return;
 		}
 		await interaction.editReply(`Current Dead by Daylight Version: **${version}**`);
