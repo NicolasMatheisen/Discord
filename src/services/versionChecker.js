@@ -1,10 +1,13 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { getCurrentDBDVersion } from '../utils/getCurrentDBDVersion.js';
 import 'dotenv/config';
 
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
-const versionFile = path.join(process.cwd(), 'src', 'data', 'version.json');
+const versionFile = path.resolve(__dirname, '..', 'data', 'version.json');
 const WEBHOOK_URL = process.env.WEBHOOK_URL;
 const DISCORD_USER_ID = process.env.DISCORD_USER_ID;
 
