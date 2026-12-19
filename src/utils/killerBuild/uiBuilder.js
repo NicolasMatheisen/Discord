@@ -72,7 +72,9 @@ export async function sendBuildResponse(interaction, build) {
 		const collector = response.createMessageComponentCollector({
 			componentType: ComponentType.Button,
 			time: 15 * 60 * 1000,
-			filter: (i) => i.customId === `show_warnings:${interaction.id}`,
+			filter: (i) =>
+				i.customId === `show_warnings:${interaction.id}` &&
+				i.user.id === interaction.user.id,
 		});
 
 		collector.on('collect', (i) =>

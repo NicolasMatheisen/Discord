@@ -1,47 +1,36 @@
 import 'dotenv/config';
-import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Client, Collection, GatewayIntentBits } from 'discord.js';
+import { loadEnvironment } from './src/config/environment.js';
+import { loadCommands, loadEvents } from './src/infrastructure/discord/loadModules.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-const token = process.env.DISCORD_TOKEN;
-const client = new Client({ intents: [GatewayIntentBits.Guilds] });
 
-client.commands = new Collection();
-client.cooldowns = new Collection();
+async function start() {
+	const environment = loadEnvironment();
+	const client = new Client({ intents: [GatewayIntentBits.Guilds] });
 
-const foldersPath = path.join(__dirname, 'src', 'commands');
-const commandItems = fs.readdirSync(foldersPath, { withFileTypes: true });
+	client.commands = new Collection();
+	client.cooldowns = new Collection();
 
-for (const item of commandItems) {
-	if (!item.isFile()) continue;
-
-	if (!item.name.endsWith('.js')) continue;
-
-	const filePath = path.join(foldersPath, item.name);
-	const command = await import(filePath);
-
-	if ('data' in command && 'execute' in command) {
-		client.commands.set(command.data.name, command);
+	const commands = await loadCommands(path.join(__dirname, 'src', 'commands'));
+	for (const [name, command] of commands) {
+		client.commands.set(name, command);
 	}
-	else {
-		console.log(`[WARNING] The command at ${filePath} is missing a required "data" or "execute" property.`);
+
+	const events = await loadEvents(path.join(__dirname, 'src', 'events'));
+	for (const event of events) {
+		const handler = (...args) => event.execute(...args);
+		if (event.once) client.once(event.name, handler);
+		else client.on(event.name, handler);
 	}
+
+	await client.login(environment.discordToken);
 }
 
-const eventsPath = path.join(__dirname, 'src', 'events');
-const eventFiles = fs.readdirSync(eventsPath).filter((file) => file.endsWith('.js'));
-for (const file of eventFiles) {
-	const filePath = path.join(eventsPath, file);
-	const { default: event } = await import(filePath);
-	if (event.once) {
-		client.once(event.name, (...args) => event.execute(...args));
-	}
-	else {
-		client.on(event.name, (...args) => event.execute(...args));
-	}
-}
-
-client.login(token);
+start().catch((error) => {
+	console.error('[FATAL] Discord bot could not start:', error);
+	process.exitCode = 1;
+});

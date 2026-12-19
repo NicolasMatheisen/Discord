@@ -21,6 +21,9 @@ export default [
 				{ type: 'services', pattern: 'src/services/' },
 				{ type: 'data', pattern: 'src/data/' },
 				{ type: 'utils', pattern: 'src/utils/' },
+				{ type: 'application', pattern: 'src/application/' },
+				{ type: 'config', pattern: 'src/config/' },
+				{ type: 'infrastructure', pattern: 'src/infrastructure/' },
 			],
 		},
 		rules: {
@@ -77,15 +80,18 @@ export default [
 					// Erstmal ist alles verboten!
 					rules: [
 						// Commands dürfen Services und Utils nutzen
-						{ from: 'commands', allow: ['services', 'utils'] },
+						{ from: 'commands', allow: ['services', 'utils', 'application'] },
 						// Events dürfen Services und Utils nutzen
-						{ from: 'events', allow: ['services', 'utils'] },
+						{ from: 'events', allow: ['services', 'utils', 'application'] },
 						// Services dürfen nur auf Data und Utils zugreifen (nicht auf Commands oder Events!)
 						{ from: 'services', allow: ['data', 'utils'] },
 						// Data darf nur Utils nutzen
 						{ from: 'data', allow: ['utils'] },
-						// Utils sind komplett unabhängig
-						{ from: 'utils', allow: [] },
+						// Utils dürfen Application-Funktionen und sich selbst nutzen
+						{ from: 'utils', allow: ['application'] },
+						{ from: 'application', allow: [] },
+						{ from: 'config', allow: [] },
+						{ from: 'infrastructure', allow: ['config'] },
 					],
 				},
 			],
