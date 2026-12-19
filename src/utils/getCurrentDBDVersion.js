@@ -4,7 +4,7 @@ function isValidVersionItem(item) {
 		   /^(\d+\.\d+\.\d+[a-z]?)\b/i.test(item?.title);
 }
 
-function parseVersionFromNews(newsItems) {
+export function parseVersionFromNews(newsItems) {
 	if (!Array.isArray(newsItems)) return null;
 
 	const targetItem = newsItems.find(isValidVersionItem);

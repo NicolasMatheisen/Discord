@@ -1,7 +1,8 @@
 import { loadKillers, loadOfferings } from './dataLoader.js';
-
-export const perkOptionNames = ['perk1', 'perk2', 'perk3', 'perk4'];
-export const addonOptionNames = ['addon1', 'addon2'];
+import {
+	PERK_OPTION_NAMES as perkOptionNames,
+	ADDON_OPTION_NAMES as addonOptionNames,
+} from '../../application/killerBuild/buildService.js';
 
 const formatChoices = (items, query) =>
 	items
